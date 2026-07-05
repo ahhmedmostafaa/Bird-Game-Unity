@@ -1,0 +1,19 @@
+# Unity-generated folders
+Library/
+Temp/
+Obj/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+.vs/
+*.csproj.user
+
+# Unity crash reports and OS files
+sysinfo.txt
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.DS_Store
+Thumbs.db
