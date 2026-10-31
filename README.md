@@ -2,6 +2,10 @@
 
 A 2D side-scrolling game built in Unity, inspired by Flappy Bird: tap to flap and navigate the bird through a continuous stream of moving pipes without colliding.
 
+## Gameplay Demo
+
+https://github.com/user-attachments/assets/92a8c1e2-52c3-41ea-ac56-ca7ab7b9a7e8
+
 ## Gameplay & Scripts
 
 | Script | Responsibility |
